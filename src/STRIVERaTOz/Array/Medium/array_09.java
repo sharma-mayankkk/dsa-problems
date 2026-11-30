@@ -4,7 +4,7 @@ package STRIVERaTOz.Array.Medium;
 public class array_09 {
     public static int[] spiralMatrix(int[][] arr) {
         int m = arr.length;
-        int n = arr[0].length;
+        int n = arr[0].length; 
 
         int left = 0, right = m - 1;
         int top = 0, bottom = n - 1;
