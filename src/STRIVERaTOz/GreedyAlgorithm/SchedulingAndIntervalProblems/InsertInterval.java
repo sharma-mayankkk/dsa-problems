@@ -1,4 +1,4 @@
-package STRIVERaTOz.GreedyAlgorithm.SchedulingAndIntervalProblems;
+ package STRIVERaTOz.GreedyAlgorithm.SchedulingAndIntervalProblems;
 
 import java.util.Arrays;
 
