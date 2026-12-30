@@ -19,6 +19,7 @@ public class InfixToPrefixConversion {
         StringBuilder sb = new StringBuilder(s);
         sb.reverse();
 
+        //interchange the opening parentheses with closing and vice-versa
         for (int i = 0; i < sb.length(); i++) {
             if (sb.charAt(i) == ')') {
                 sb.setCharAt(i, '(');
@@ -31,6 +32,7 @@ public class InfixToPrefixConversion {
         StringBuilder ans = new StringBuilder();
         Stack<Character> st = new Stack<>();
 
+        //do the postfix conversion
         while (i < sb.length()) {
             char ch = sb.charAt(i);
             if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z') || (ch >= '0' && ch <= '9')) {
@@ -43,6 +45,7 @@ public class InfixToPrefixConversion {
                 }
                 st.pop();
             } else {
+                //special case handling for the exponent operator
                 if (ch == '^') {
                     while (!st.isEmpty() && priority(ch) <= priority(st.peek())) {
                         ans.append(st.pop());
